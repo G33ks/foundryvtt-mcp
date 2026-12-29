@@ -590,11 +590,7 @@ export interface WorldPlaylistEntry {
  * - `retrying`: the last attempt failed for another reason; retrying.
  */
 export type ConnectionState =
-  | 'connected'
-  | 'disconnected'
-  | 'reauthenticating'
-  | 'waiting-for-world'
-  | 'retrying';
+  'connected' | 'disconnected' | 'reauthenticating' | 'waiting-for-world' | 'retrying';
 
 /** {@link FoundryClient.connectionStatus}. */
 export interface ConnectionStatus {

@@ -20,13 +20,7 @@
 import { isRecord } from '../utils/guards.js';
 
 export type ToolDependency =
-  | 'socket'
-  | 'socket+bridge'
-  | 'bridge'
-  | 'rest'
-  | 'rest-or-local'
-  | 'local'
-  | 'health';
+  'socket' | 'socket+bridge' | 'bridge' | 'rest' | 'rest-or-local' | 'local' | 'health';
 
 const SOCKET_TOOLS = [
   // Reads from the cached world (search_actors, get_actor_details,

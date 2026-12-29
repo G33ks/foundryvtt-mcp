@@ -28,8 +28,7 @@ export const BRIDGE_MANIFEST_URL =
   'https://raw.githubusercontent.com/G33ks/foundryvtt-mcp/main/foundry-module/module.json';
 
 export type Verdict<T = undefined> =
-  | { ok: true; value: T; message: string; warning?: string }
-  | { ok: false; message: string };
+  { ok: true; value: T; message: string; warning?: string } | { ok: false; message: string };
 
 const REQUEST_TIMEOUT_MS = 15000;
 
